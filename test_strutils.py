@@ -11,3 +11,11 @@ def test_extra_spaces():
 
 def test_special_characters():
     assert slugify("Café & Co.!") == "caf-co"
+
+
+def test_empty_string():
+    assert slugify("") == ""
+
+
+def test_only_special_characters():
+    assert slugify("!!!") == ""
